@@ -121,6 +121,7 @@ markers:
       ', id: KR5g0034_ZTDZ_015-bkkkrnewl25}
   - {type: line-break, offset: 288, content: '', id: KR5g0034_SJB_015-310793a06}
   - {type: punctuation, offset: 294, content: (, id: KR5g0034_ZTDZ_015-bkkpn1}
+  - {type: voice, offset: 294, length: 2, name: note, id: n1}
   - {type: punctuation, offset: 296, content: ), id: KR5g0034_ZTDZ_015-bkkpn2}
   - {type: 'kr:newline', offset: 296, content: '
 
@@ -213,6 +214,7 @@ markers:
       ', id: KR5g0034_ZTDZ_015-bkkkrnewl46}
   - {type: line-break, offset: 621, content: '', id: KR5g0034_SJB_015-310793b07}
   - {type: punctuation, offset: 631, content: (, id: KR5g0034_ZTDZ_015-bkkpn3}
+  - {type: voice, offset: 631, length: 4, name: note, id: n2}
   - {type: punctuation, offset: 633, content: /, id: KR5g0034_ZTDZ_015-bkkpn4}
   - {type: punctuation, offset: 635, content: ), id: KR5g0034_ZTDZ_015-bkkpn5}
   - {type: 'kr:newline', offset: 640, content: '
@@ -424,6 +426,7 @@ markers:
       ', id: KR5g0034_ZTDZ_015-bkkkrnewl93}
   - {type: line-break, offset: 1290, content: '', id: KR5g0034_SJB_015-310794a15}
   - {type: punctuation, offset: 1306, content: (, id: KR5g0034_ZTDZ_015-bkkpn6}
+  - {type: voice, offset: 1306, length: 4, name: note, id: n3}
   - {type: punctuation, offset: 1307, content: /, id: KR5g0034_ZTDZ_015-bkkpn7}
   - {type: punctuation, offset: 1308, content: ), id: KR5g0034_ZTDZ_015-bkkpn8}
   - {type: 'kr:newline', offset: 1308, content: '
@@ -515,6 +518,7 @@ markers:
       ', id: KR5g0034_ZTDZ_015-bkkkrnewl112}
   - {type: line-break, offset: 1520, content: '', id: KR5g0034_SJB_015-310794b14}
   - {type: punctuation, offset: 1526, content: (, id: KR5g0034_ZTDZ_015-bkkpn12}
+  - {type: voice, offset: 1526, length: 2, name: note, id: n4}
   - {type: punctuation, offset: 1528, content: ), id: KR5g0034_ZTDZ_015-bkkpn13}
   - {type: 'kr:newline', offset: 1528, content: '
 
@@ -542,4 +546,4 @@ markers:
 
       ', id: KR5g0034_ZTDZ_015-bkkp8}
   back: []
-hash: sha256:f8f2470858bdadcec4ee0954203e14e25a8f0d3cd23e442b629e0e30ad71c615
+hash: sha256:e341031beb7cdb937ccfccfdd4a129bae1dfa4ac5df8036812b6c44129dbbf23

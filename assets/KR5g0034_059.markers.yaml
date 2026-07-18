@@ -40,6 +40,7 @@ markers:
       ', id: KR5g0034_krp_059-bkkkrnewl6}
   - {type: line-break, offset: 36, content: '', id: KR5g0034_HFL_059-001a07}
   - {type: punctuation, offset: 38, content: (, id: KR5g0034_krp_059-bkkpn1}
+  - {type: voice, offset: 38, length: 1, name: note, id: n1}
   - {type: punctuation, offset: 39, content: ), id: KR5g0034_krp_059-bkkpn2}
   - {type: substitution, offset: 47, original: 䖍, replacement: 虔, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-4766}}
   - {type: 'kr:newline', offset: 51, content: '
@@ -93,9 +94,11 @@ markers:
       ', id: KR5g0034_krp_059-bkkkrnewl18}
   - {type: line-break, offset: 221, content: '', id: KR5g0034_HFL_059-001b08}
   - {type: punctuation, offset: 231, content: (, id: KR5g0034_krp_059-bkkpn3}
+  - {type: voice, offset: 231, length: 1, name: note, id: n2}
   - {type: punctuation, offset: 232, content: ), id: KR5g0034_krp_059-bkkpn4}
   - {type: substitution, offset: 234, original: 爲, replacement: 為, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19875}}
   - {type: punctuation, offset: 235, content: (, id: KR5g0034_krp_059-bkkpn5}
+  - {type: voice, offset: 235, length: 2, name: note, id: n3}
   - {type: punctuation, offset: 237, content: ), id: KR5g0034_krp_059-bkkpn6}
   - {type: 'kr:newline', offset: 238, content: '
 
@@ -106,6 +109,7 @@ markers:
       ', id: KR5g0034_krp_059-bkkkrnewl20}
   - {type: line-break, offset: 247, content: '', id: KR5g0034_HFL_059-001b10}
   - {type: punctuation, offset: 253, content: (, id: KR5g0034_krp_059-bkkpn7}
+  - {type: voice, offset: 253, length: 1, name: note, id: n4}
   - {type: punctuation, offset: 254, content: ), id: KR5g0034_krp_059-bkkpn8}
   - {type: 'kr:newline', offset: 264, content: '
 
@@ -618,4 +622,4 @@ markers:
 
       ', id: KR5g0034_krp_059-bkkkrnewl131}
   back: []
-hash: sha256:3aa9ea181047ee6045b7b3314f5206e17ed168821326f5dfc54728fa379dfef8
+hash: sha256:79c7d6f76ee9eb89a2bdcab5e54b63da4fe6f1eae8ad823a7269a8b933e9ec88
